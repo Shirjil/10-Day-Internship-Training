@@ -1,0 +1,5 @@
+location,cleanliness_score,odor_score,waste_level,footfall,complaints
+Bus Stand,6.17,3.95,54.96,297.58,3.71
+Market,6.05,3.85,54.35,385.11,4.73
+Park,7.61,2.4,33.04,118.0,1.58
+Railway Station,6.24,3.79,53.48,298.26,3.5

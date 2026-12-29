@@ -1,0 +1,6 @@
+,cleanliness_score,odor_score,waste_level,footfall,complaints
+mean,6.54,3.47,48.61,273.97,3.38
+median,6.4,3.45,49.0,291.0,3.0
+min,3.5,0.0,6.0,92.0,0.0
+max,10.0,7.3,90.0,5000.0,60.0
+std,1.4,1.63,15.6,347.32,4.76
