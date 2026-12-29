@@ -1,0 +1,33 @@
+{
+  "rows_in": 204,
+  "missing": {
+    "facility_id": 1,
+    "location": 0,
+    "cleanliness_score": 1,
+    "odor_score": 1,
+    "waste_level": 1,
+    "water_availability": 1,
+    "footfall": 1,
+    "complaints": 0,
+    "inspection_date": 0
+  },
+  "invalid": {
+    "water_availability": 0,
+    "inspection_date": 1,
+    "cleanliness_score": 1,
+    "odor_score": 1,
+    "waste_level": 1,
+    "footfall": 0,
+    "complaints": 1
+  },
+  "duplicates_removed": 4,
+  "rows_dropped_no_id_location_or_date": 2,
+  "outliers": {
+    "cleanliness_score": 0,
+    "odor_score": 0,
+    "waste_level": 0,
+    "footfall": 1,
+    "complaints": 4
+  },
+  "rows_out": 198
+}
