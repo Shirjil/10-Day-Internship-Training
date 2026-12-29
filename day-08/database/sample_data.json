@@ -1,0 +1,54 @@
+{
+  "departments": [
+    {
+      "id": 1,
+      "name": "Facilities & Maintenance",
+      "code": "FAC"
+    },
+    {
+      "id": 2,
+      "name": "Sanitation & Hygiene",
+      "code": "SAN"
+    },
+    {
+      "id": 3,
+      "name": "IT & Smart Systems",
+      "code": "ITS"
+    },
+    {
+      "id": 4,
+      "name": "Administration & HR",
+      "code": "ADM"
+    }
+  ],
+  "facilities": [
+    {
+      "id": 1,
+      "facility_code": "FAC-001",
+      "name": "North Wing Washroom",
+      "cleanliness_score": 42.5,
+      "status": "poor"
+    },
+    {
+      "id": 2,
+      "facility_code": "FAC-002",
+      "name": "Central Cafeteria",
+      "cleanliness_score": 84.0,
+      "status": "good"
+    },
+    {
+      "id": 3,
+      "facility_code": "FAC-003",
+      "name": "Main Entrance Lobby",
+      "cleanliness_score": 91.5,
+      "status": "good"
+    },
+    {
+      "id": 4,
+      "facility_code": "FAC-004",
+      "name": "East Parking Restroom",
+      "cleanliness_score": 35.0,
+      "status": "poor"
+    }
+  ]
+}
