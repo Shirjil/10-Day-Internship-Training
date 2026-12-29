@@ -1,0 +1,1 @@
+{ "type": "module", "private": true, "scripts": { "start": "node employee-dashboard/server.js", "concepts": "node javascript/concepts.js", "test": "node --test" } }
