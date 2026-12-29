@@ -1,0 +1,35 @@
+{
+  "validation_f1": {
+    "Logistic Regression": 0.837,
+    "Decision Tree": 0.819,
+    "Random Forest": 0.835
+  },
+  "selected_model": "Logistic Regression",
+  "train_f1": 0.847,
+  "test": {
+    "accuracy": 0.855,
+    "precision": 0.797,
+    "recall": 0.786,
+    "f1": 0.791
+  },
+  "confusion_matrix [[TN, FP], [FN, TP]]": [
+    [
+      116,
+      14
+    ],
+    [
+      15,
+      55
+    ]
+  ],
+  "always_low_accuracy": 0.65,
+  "feature_importance": {
+    "waste_level": 0.077,
+    "cleanliness_score": 0.033,
+    "complaints": 0.028,
+    "visitors_since_cleaning": 0.024,
+    "odor_score": 0.009,
+    "hours_since_cleaning": -0.001,
+    "footfall": -0.006
+  }
+}
